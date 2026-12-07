@@ -1,33 +1,33 @@
 # 🚀 本周热门 GitHub 项目 Top 10
 
-> 更新时间：2026-11-30
+> 更新时间：2026-12-07
 
-### 1. [backnotprop/plannotator](https://github.com/backnotprop/plannotator)
-- 简介：The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+### 1. [anthropics/formal-math](https://github.com/anthropics/formal-math)
+- 简介：无描述
 
-### 2. [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
-- 简介：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+### 2. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+- 简介：A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 
-### 3. [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)
-- 简介：Keep your coding agent up to date with the latest web best practices
+### 3. [p-e-w/heretic](https://github.com/p-e-w/heretic)
+- 简介：Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
 
-### 4. [n8n-io/nod](https://github.com/n8n-io/nod)
-- 简介：Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+### 4. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
+- 简介：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
-### 5. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-- 简介：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+### 5. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+- 简介：AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
 
-### 6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-- 简介：AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+### 6. [stablyai/orca](https://github.com/stablyai/orca)
+- 简介：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-### 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
-- 简介：Chrome DevTools for coding agents
+### 7. [thesysdev/openui](https://github.com/thesysdev/openui)
+- 简介：The Open Standard for Generative UI
 
-### 8. [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)
-- 简介：Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+### 8. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+- 简介：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
-### 9. [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
-- 简介：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+### 9. [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)
+- 简介：A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
 
-### 10. [meta/astryx](https://github.com/meta/astryx)
-- 简介：An open source design system that's fully customizable and agent ready
+### 10. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+- 简介：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
